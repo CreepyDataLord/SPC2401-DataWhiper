@@ -11,3 +11,4 @@
 | 6.Ahmed Omar |CT101/G/19541/23 | Member|
 | 7.Njeri Fabian | CT101/G/18012/23| Member|
 | 8.Wesley Kiplagat |CT101/G/18913/23 | Member|
+| 9.Ali Mark        |CT101/G/18257/23 | Member|

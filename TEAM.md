@@ -3,7 +3,6 @@
 | Name | Reg. No. | Role |
 |------|----------|------|
 | (contributer) | (reg no) | Code + docs |
-
 | 1.Mutisya Mwanzia | CT101/G/19165/23 | Member |
 | 2.Haidar Zuma |CT101/G/20354/23 | Member|
 | 3.Brian Kipruto |CT101/G/19321/23 | Member|
